@@ -1,436 +1,157 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vijay Surineela — Data Scientist &amp; ML Engineer</title>
-<meta name="description" content="Portfolio of Vijay Surineela — Data Scientist and ML Engineer.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vijay Surineela — Machine Learning Engineer</title>
+  <meta name="description" content="Machine learning engineer, researcher and Salesforce-certified software engineer specializing in applied ML, data processing and reliable software systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="grain" aria-hidden="true"></div>
 <div class="letterbox letterbox-top" aria-hidden="true"></div>
 <div class="letterbox letterbox-bottom" aria-hidden="true"></div>
-
-
-<!-- ===== NAV ===== -->
 <header class="nav" id="nav">
   <div class="nav-inner">
     <a href="#top" class="nav-mark">VS</a>
     <nav class="nav-links">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
-      <a href="#research">Research</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
     </nav>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
-
 <!-- ===== HERO ===== -->
 <section class="hero" id="top">
   <canvas id="descentCanvas" aria-hidden="true"></canvas>
   <div class="hero-inner">
-    <p class="eyebrow mono">Data Science &amp; ML Engineering</p>
+    <p class="eyebrow mono">Machine Learning &amp; Software Engineering</p>
     <h1 class="hero-title">Vijay<br>Surineela</h1>
-    <p class="hero-sub">I build models that go from research to production — from convex
-      optimization proofs to retrieval-augmented chatbots and cloud-scale training pipelines.</p>
+    <p class="hero-sub">I build machine learning models, reproducible training pipelines, and reliable software systems — from mathematical modeling and experimentation to cloud deployment.</p>
     <div class="hero-actions">
       <a href="#projects" class="btn btn-primary">View Projects</a>
-      <div class="resume-group">
-        <a href="Resume_DS.pdf" class="btn btn-ghost" download>Résumé — Data Science</a>
-        <a href="resume-ml-engineering.pdf" class="btn btn-ghost" download>Résumé — ML Engineering</a>
-      </div>
+      <div class="resume-group"><a href="Resume_DS.pdf" class="btn btn-ghost" download>Résumé — Data Science</a><a href="resume-ml-engineering.pdf" class="btn btn-ghost" download>Résumé — ML Engineering</a></div>
     </div>
-    <p class="hero-caption mono">f(A) = Tr(AᵀMA) − λ·log det(AᵀNA + γI) &nbsp;→&nbsp; global minimum</p>
+    <p class="hero-caption mono">Applied ML · Research · Data Engineering · Production Systems</p>
   </div>
 </section>
-
 <!-- ===== STATS STRIP ===== -->
-<section class="stats-strip">
-  <div class="stats-inner">
-    <div class="stat">
-      <p class="stat-number mono" data-target="52" data-suffix="K+">0</p>
-      <p class="stat-label">CRM records analyzed</p>
-    </div>
-    <div class="stat">
-      <p class="stat-number mono" data-target="73" data-suffix="%">0</p>
-      <p class="stat-label">dataset size reduction</p>
-    </div>
-    <div class="stat">
-      <p class="stat-number mono" data-target="18" data-suffix="">0</p>
-      <p class="stat-label">datasets benchmarked in research</p>
-    </div>
-    <div class="stat">
-      <p class="stat-number mono" data-target="50" data-suffix="%">0</p>
-      <p class="stat-label">GPU memory cut via BF16</p>
-    </div>
-  </div>
-</section>
-
+<section class="stats-strip"><div class="stats-inner">
+  <div class="stat"><p class="stat-number mono" data-target="3" data-suffix="">0</p><p class="stat-label">Research papers</p></div>
+  <div class="stat"><p class="stat-number mono" data-target="73" data-suffix="%">0</p><p class="stat-label">Dataset size reduction</p></div>
+  <div class="stat"><p class="stat-number mono" data-target="22" data-suffix="K+">0</p><p class="stat-label">Feature dimensions modeled</p></div>
+  <div class="stat"><p class="stat-number mono" data-target="50" data-suffix="%">0</p><p class="stat-label">Approx. GPU memory reduction via BF16</p></div>
+</div></section>
 <!-- ===== ABOUT ===== -->
-<section class="section reveal" id="about">
-  <div class="section-inner narrow">
-    <p class="eyebrow mono">About</p>
-    <h2 class="section-title">Grounded in theory, shipped in production.</h2>
-    <p class="lead">
-      I'm a graduate student and researcher working across data science and machine learning
-      engineering — publishing convex optimization methods for high-dimensional biological data
-      on one side, and building retrieval-augmented chatbots and cloud training pipelines on the
-      other. I care about models that are not just accurate, but explainable, efficient, and
-      honest about their failure modes.
-    </p>
-    <p class="lead">
-      My work spans supervised dimensionality reduction, diffusion-based synthetic data
-      generation, NLP, and applied ML infrastructure — with hands-on experience taking a project
-      from a Jupyter notebook to a scalable, monitored training job on the cloud.
-    </p>
-  </div>
-</section>
-
+<section class="section reveal" id="about"><div class="section-inner narrow">
+  <p class="eyebrow mono">About</p><h2 class="section-title">From mathematical foundations to production systems.</h2>
+  <p class="lead">I am a machine learning engineer and researcher with an M.S. in Computer Science from Wright State University and 3+ years of combined experience in applied machine learning, research, and production software engineering.</p>
+  <p class="lead">My work spans classification, clustering, dimensionality reduction, generative modeling, statistical optimization, and high-dimensional data analysis. I have contributed to three research papers, including two ICMLA 2026 papers and a journal article in Artificial Intelligence Review.</p>
+  <p class="lead">I have hands-on experience building reusable ML training pipelines, processing large datasets, optimizing GPU workloads, tracking experiments, and deploying containerized applications. My enterprise software engineering background includes Salesforce automation, data validation, debugging, automated testing, and release management. I hold Salesforce Platform Developer I and Platform App Builder certifications.</p>
+  <p class="lead">My interests include applied ML, anomaly detection, scalable data systems, and reliable ML infrastructure.</p>
+</div></section>
 <!-- ===== EXPERIENCE ===== -->
-<section class="section alt reveal" id="experience">
-  <div class="section-inner">
-    <p class="eyebrow mono">Experience</p>
-    <h2 class="section-title">Where I've worked</h2>
-
-    <div class="timeline">
-
-      <article class="tl-item reveal-item">
-        <div class="tl-marker"></div>
-        <div class="tl-content">
-          <div class="tl-head">
-            <h3>ML Intern</h3>
-            <span class="tl-date mono">Jun 2025 – Apr 2026</span>
-          </div>
-          <p class="tl-org">Vosyn · AI-driven real-time multilingual voice &amp; video localization</p>
-          <ul class="tl-list">
-            <li>Built supervised Text-to-Semantic (T2S) training pipelines for a 2-stage TTS
-              architecture — dataset loading, model init, training loop, and checkpointing.</li>
-            <li>Integrated MLflow experiment tracking for reproducible T2S training runs.</li>
-            <li>Launched and monitored containerized training jobs on Google Cloud Vertex AI.</li>
-            <li>Benchmarked Gemma 3 1B for machine translation; cut memory usage <strong>~50%</strong>
-              using BF16 mixed precision after FP32 exceeded available GPU memory.</li>
-            <li>Built BLEU / chrF evaluation workflows across 10 European language pairs.</li>
-            <li>Compressed a ~98GB multilingual dataset to ~26GB (<strong>~73.5%</strong> reduction)
-              via Parquet-based storage.</li>
-          </ul>
-          <div class="tag-row">
-            <span class="tag">PyTorch</span><span class="tag">Vertex AI</span>
-            <span class="tag">MLflow</span><span class="tag">Gemma</span>
-            <span class="tag">BF16</span><span class="tag">Parquet</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="tl-item reveal-item">
-        <div class="tl-marker"></div>
-        <div class="tl-content">
-          <div class="tl-head">
-            <h3>Research Assistant</h3>
-            <span class="tl-date mono">Sept 2024 – May 2026</span>
-          </div>
-          <p class="tl-org">Dept. of Computer Science &amp; Engineering · advised by Dr. Tomojit Ghosh</p>
-          <ul class="tl-list">
-            <li>Co-authored <em>ConvexLDA</em>, a convex reformulation of Linear Discriminant
-              Analysis, submitted to <em>Knowledge-Based Systems</em> — benchmarked on 18 datasets
-              including RNA-seq and image data.</li>
-            <li>Developed <em>Block-wise DDPM</em>, a diffusion-based synthetic data generation
-              framework for high-dimensional, low-sample-size biological data.</li>
-            <li>Ran large-scale benchmarking against Fisher LDA, WDDR, and other state-of-the-art
-              dimensionality reduction methods.</li>
-          </ul>
-          <div class="tag-row">
-            <span class="tag">Convex Optimization</span><span class="tag">PyTorch</span>
-            <span class="tag">Diffusion Models</span><span class="tag">RNA-seq</span>
-          </div>
-        </div>
-      </article>
-
-      <article class="tl-item reveal-item">
-        <div class="tl-marker"></div>
-        <div class="tl-content">
-          <div class="tl-head">
-            <h3>Software Developer</h3>
-            <span class="tl-date mono">Aug 2021 – Aug 2023</span>
-          </div>
-          <p class="tl-org">Tech Mahindra · Hyderabad, India</p>
-          <ul class="tl-list">
-            <li>Analyzed 52K+ Salesforce CRM records (SOQL, Tableau, Excel) for customer
-              segmentation, SLA trend analysis, and ad hoc business reporting.</li>
-            <li>Engineered 9 derived CRM features and standardized 12 reporting fields via
-              picklists, validation rules, and guided Salesforce Flows.</li>
-            <li>Built Tableau dashboards across 8 customer-ops KPIs, contributing to a drop in
-              SLA breach rate (18.2%→14.9%), resolution time (39.6→34.8 hrs), and repeat
-              complaints (16.4%→13.7%).</li>
-            <li>Segmented telecom customers into retention-risk cohorts using complaint history,
-              SLA breaches, tenure, and plan type.</li>
-            <li>Maintained 85%+ test coverage (Apex, Jest); coordinated releases across
-              Dev/QA/UAT/Production using GitLab.</li>
-          </ul>
-          <div class="tag-row">
-            <span class="tag">Salesforce / Apex</span><span class="tag">Tableau</span>
-            <span class="tag">SOQL</span><span class="tag">GitLab</span><span class="tag">Jest</span>
-          </div>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ===== EDUCATION ===== -->
-<section class="section reveal" id="education">
-  <div class="section-inner">
-    <p class="eyebrow mono">Education</p>
-    <h2 class="section-title">Degree &amp; thesis</h2>
-
-    <div class="edu-block">
-      <div style="display:flex; gap:20px; align-items:flex-start;">
-        <a href="Diploma%20image%20wright%20state.jpg" target="_blank" rel="noopener" class="talks-photo" style="width:96px; height:96px; border-style:solid; background-image:url('Diploma%20image%20wright%20state.jpg');" aria-label="View diploma image"></a>
-        <div style="flex:1;">
-          <div class="tl-head">
-            <h3>M.S. in Computer Science</h3>
-            <span class="tl-date mono">Aug 2023 – May 2026</span>
-          </div>
-          <p class="tl-org">Wright State University, Dayton, Ohio</p>
-          <p class="thesis-title">Thesis: “Dimensionality Reduction and Synthetic Data Generation for
-            High-Dimensional, Low-Sample-Size Biological Data”</p>
-          <div class="tag-row">
-            <span class="tag">Thesis Defended</span>
-            <span class="tag">Submitted to OhioLINK</span>
-            <span class="tag">Diploma Conferred</span>
-          </div>
-        </div>
-      </div>
-      <a href="Diploma%20image%20wright%20state.jpg" class="card-link" style="display:block; margin-top:14px" target="_blank" rel="noopener">View Diploma Certificate →</a>
-      <a href="https://etd.ohiolink.edu/acprod/odb_etd/r/etd/search/10?p10_accession_num=wright1780171807628325&clear=10&session=104363219636484" class="card-link" style="display:block; margin-top:6px" target="_blank" rel="noopener">View Thesis on OhioLINK →</a>
-    </div>
-
-    <div class="edu-block talks">
-      <h4 class="mono talks-label">Talks &amp; Presentations</h4>
-      <ul class="talks-list">
-        <li>
-          <div class="talks-photo" style="background-image:url('1777334929784.jpg')">
-          </div>
-          <div class="talks-text">
-            <span class="talks-year mono">2026</span>
-            <span>Celebration of Research, Wright State University — Participated,
-              presenting <em>Block-wise DDPM</em></span>
-          </div>
-        </li>
-        <li>
-          <div class="talks-photo" style="background-image:url('1747145212922.jpg')">
-          </div>
-          <div class="talks-text">
-            <span class="talks-year mono">2025</span>
-            <span>Celebration of Research, Wright State University — Participated,
-              presenting <em>ConvexLDA</em></span>
-          </div>
-        </li>
+<section class="section alt reveal" id="experience"><div class="section-inner">
+  <p class="eyebrow mono">Experience</p><h2 class="section-title">Where I've worked</h2>
+  <div class="timeline">
+    <article class="tl-item reveal-item"><div class="tl-marker"></div><div class="tl-content">
+      <div class="tl-head"><h3>Machine Learning Intern</h3><span class="tl-date mono">Jun 2025 – Apr 2026</span></div>
+      <p class="tl-org">Vosyn Inc. · Multilingual voice &amp; video localization · Remote</p>
+      <ul class="tl-list">
+        <li>Developed a modular <strong>MaskGCT text-to-semantic training pipeline</strong> with dataset loading, token preparation, model initialization, training loops, and checkpointing; validated token alignment and preprocessing consistency.</li>
+        <li>Integrated MLflow to record training parameters, metrics, checkpoints, and run artifacts for reproducible experiments.</li>
+        <li>Launched and monitored containerized training jobs on Google Cloud Vertex AI.</li>
+        <li>Benchmarked Gemma 3 1B inference across precision configurations; BF16 reduced GPU memory usage by approximately <strong>50%</strong>. Evaluated INT8 and INT4 quantization against latency, memory, and output stability.</li>
+        <li>Converted <strong>98 GB of multilingual data to 26 GB of Parquet storage</strong>, reducing the dataset footprint by 73.5%.</li>
+        <li>Built BLEU and chrF evaluation workflows across 10 European language pairs and documented preprocessing, experimental results, and training artifacts.</li>
       </ul>
-    </div>
+      <div class="tag-row"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">MaskGCT</span><span class="tag">MLflow</span><span class="tag">Vertex AI</span><span class="tag">Docker</span><span class="tag">Parquet</span><span class="tag">GPU Optimization</span></div>
+    </div></article>
+    <article class="tl-item reveal-item"><div class="tl-marker"></div><div class="tl-content">
+      <div class="tl-head"><h3>Research Assistant – Machine Learning &amp; Generative AI</h3><span class="tl-date mono">Nov 2024 – May 2026</span></div>
+      <p class="tl-org">Wright State University · Dayton, OH · Advised by Dr. Tomojit Ghosh</p>
+      <ul class="tl-list">
+        <li>Developed <strong>Centroid Discriminant Projection Analysis (CDPA)</strong>, optimizing within-class compactness and class-centroid separation using PyTorch autograd, Adam, and GPU training.</li>
+        <li>Benchmarked CDPA against <strong>eight LDA-family baselines across 11 datasets</strong> using five-fold cross-validation, 20 repeated train/test splits, nearest-neighbor accuracy, runtime, and convergence analysis.</li>
+        <li>Designed a sample-induced block-wise DDPM approach across six biological datasets, training diffusion models on lower-dimensional feature blocks and reconstructing samples in spaces of up to <strong>22,283 features</strong>.</li>
+        <li>Evaluated synthetic-data fidelity using KL divergence, pairwise-distance distributions, PCA diagnostics, and principal-subspace angles; compared eight block sizes and diffusion horizons against vanilla DDPM and scDiffusion.</li>
+        <li>Improved downstream classification accuracy through synthetic augmentation by <strong>5.39 percentage points on GLI-85</strong> and <strong>0.93 points on ALLAML</strong> across 25 repeated ANN trials.</li>
+        <li>Analyzed VAE, LSH-GAN, and scDiffusion behavior under data scarcity, including reconstruction fidelity, distribution shift, and model robustness.</li>
+      </ul>
+      <div class="tag-row"><span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">Classification</span><span class="tag">Dimensionality Reduction</span><span class="tag">DDPM</span><span class="tag">VAE</span><span class="tag">Statistical Modeling</span><span class="tag">HDLSS</span></div>
+    </div></article>
+    <article class="tl-item reveal-item"><div class="tl-marker"></div><div class="tl-content">
+      <div class="tl-head"><h3>Software Engineer</h3><span class="tl-date mono">Aug 2021 – Aug 2023</span></div>
+      <p class="tl-org">Tech Mahindra Ltd. · Hyderabad, India</p>
+      <ul class="tl-list">
+        <li>Developed production-grade, data-driven Salesforce applications using Apex, Lightning Web Components, SOQL, and JavaScript.</li>
+        <li>Engineered event-driven workflows for case intake, rule-based complaint categorization, data validation, field updates, approvals, and automated escalations using Salesforce Flows and Apex Triggers.</li>
+        <li>Analyzed <strong>52,000+ CRM records</strong> using SOQL, Tableau, and Excel for customer segmentation, complaint patterns, and SLA trend analysis; engineered nine derived features and standardized 12 reporting fields.</li>
+        <li>Segmented customers into retention-risk cohorts using complaint history, SLA breaches, tenure, and plan type.</li>
+        <li>Investigated data inconsistencies, processing failures, application defects, and release regressions to improve production reliability.</li>
+        <li>Implemented automated unit and regression tests using Apex and Jest, maintaining <strong>85%+ code coverage</strong> and contributing to a <strong>25% reduction in defects</strong>.</li>
+        <li>Collaborated with engineering, business, and QA teams on requirements, implementation, testing, and release coordination across development, QA, UAT, and production environments using GitLab.</li>
+      </ul>
+      <div class="tag-row"><span class="tag">Salesforce</span><span class="tag">Apex</span><span class="tag">SOQL</span><span class="tag">LWC</span><span class="tag">Data Processing</span><span class="tag">Feature Engineering</span><span class="tag">Tableau</span><span class="tag">GitLab</span><span class="tag">Jest</span></div>
+    </div></article>
   </div>
-</section>
-
+</div></section>
+<!-- ===== EDUCATION ===== -->
+<section class="section reveal" id="education"><div class="section-inner">
+  <p class="eyebrow mono">Education</p><h2 class="section-title">Degree &amp; thesis</h2>
+  <div class="edu-block">
+    <div style="display:flex; gap:20px; align-items:flex-start;">
+      <a href="Diploma%20image%20wright%20state.jpg" target="_blank" rel="noopener" class="talks-photo" style="width:96px; height:96px; border-style:solid; background-image:url('Diploma%20image%20wright%20state.jpg');" aria-label="View diploma image"></a>
+      <div style="flex:1;"><div class="tl-head"><h3>M.S. in Computer Science</h3><span class="tl-date mono">May 2026</span></div><p class="tl-org">Wright State University, Dayton, Ohio · GPA: 3.625/4.0</p><p class="thesis-title">Thesis: “Dimensionality Reduction and Synthetic Data Generation for High-Dimensional, Low-Sample-Size Biological Data”</p><div class="tag-row"><span class="tag">Thesis Defended</span><span class="tag">Submitted to OhioLINK</span><span class="tag">Diploma Conferred</span></div></div>
+    </div>
+    <a href="Diploma%20image%20wright%20state.jpg" class="card-link" style="display:block; margin-top:14px" target="_blank" rel="noopener">View Diploma Certificate →</a>
+    <a href="https://etd.ohiolink.edu/acprod/odb_etd/r/etd/search/10?p10_accession_num=wright1780171807628325&amp;clear=10&amp;session=104363219636484" class="card-link" style="display:block; margin-top:6px" target="_blank" rel="noopener">View Thesis on OhioLINK →</a>
+  </div>
+  <div class="edu-block"><div class="tl-head"><h3>B.Tech. in Mechanical Engineering</h3><span class="tl-date mono">May 2021</span></div><p class="tl-org">Mahindra University, India · GPA: 8.3/10</p></div>
+  <div class="edu-block talks"><h4 class="mono talks-label">Talks &amp; Presentations</h4><ul class="talks-list">
+    <li><div class="talks-photo" style="background-image:url('1777334929784.jpg')"></div><div class="talks-text"><span class="talks-year mono">2026</span><span>Celebration of Research, Wright State University — presented <em>Block-wise DDPM</em></span></div></li>
+    <li><div class="talks-photo" style="background-image:url('1747145212922.jpg')"></div><div class="talks-text"><span class="talks-year mono">2025</span><span>Celebration of Research, Wright State University — presented <em>ConvexLDA</em></span></div></li>
+  </ul></div>
+</div></section>
 <!-- ===== RESEARCH ===== -->
-<section class="section reveal" id="research">
-  <div class="section-inner">
-    <p class="eyebrow mono">Research</p>
-    <h2 class="section-title">Published &amp; submitted work</h2>
-
-    <div class="research-grid">
-      <article class="research-card reveal-item tilt-card">
-        <p class="mono card-kicker">Submitted · Knowledge-Based Systems</p>
-        <h3>ConvexLDA: A Convex Formulation of Linear Discriminant Analysis</h3>
-        <p>A fully convex, differentiable reformulation of LDA that replaces the ill-conditioned
-          matrix inversion at the heart of classical LDA with a smooth log-determinant surrogate.
-          Proven convex with O(1/t) convergence, and benchmarked against Fisher LDA and 11
-          state-of-the-art variants across 18 datasets spanning imaging, speech, and single-cell
-          RNA-seq — outperforming the best prior method by 20–25 points on high-dimensional
-          biological data.</p>
-        <div class="tag-row">
-          <span class="tag">Convex Optimization</span><span class="tag">Dimensionality Reduction</span>
-          <span class="tag">HDLSS</span>
-        </div>
-        <p class="card-byline">with Dr. Tomojit Ghosh, Wright State University</p>
-        <a href="https://arxiv.org/abs/2503.13623" class="card-link" style="display:block; margin-top:8px" target="_blank" rel="noopener">View Preprint on arXiv →</a>
-      </article>
-
-      <article class="research-card reveal-item tilt-card">
-        <p class="mono card-kicker">Submitted · Knowledge-Based Systems</p>
-        <h3>Generative AI in Biology: A Critical Review of Applications, Challenges, and Implications for High-Dimensional Omics Data</h3>
-        <p>Co-authored a systematic review of 500+ papers (2015–2024) surveying how GANs, VAEs,
-          and Diffusion Models have been applied to high-dimensional Omics data, cataloging 128
-          biological datasets and their preprocessing pipelines. Independently designed and ran
-          the VAE and scDiffusion arms of the paper's empirical benchmark — training and
-          evaluating both architectures on three high-dimensional, low-sample-size (HDLSS)
-          microarray datasets (Breast Cancer, Motion Sickness, IBD), using KL divergence,
-          pairwise-distance histograms, and PCA projections to quantify how faithfully each
-          model reproduced the real data distribution. Results showed VAEs consistently
-          generalize best under extreme sample scarcity, while scDiffusion needed substantially
-          more data to avoid mode collapse — a finding that directly shaped the sparsity-aware
-          design of ConvexLDA and Block-wise DDPM.</p>
-        <div class="tag-row">
-          <span class="tag">VAE</span><span class="tag">Diffusion Models</span>
-          <span class="tag">Model Benchmarking</span><span class="tag">HDLSS</span>
-        </div>
-        <p class="card-byline">with Dr. Tomojit Ghosh, Wright State University, and collaborators at the University of Tennessee at Chattanooga</p>
-      </article>
-
-      <article class="research-card reveal-item tilt-card">
-        <p class="mono card-kicker">Preprint</p>
-        <h3>Sample-Induced Block-wise DDPM for Synthetic Data Generation in HDLSS Regime</h3>
-        <p>Vanilla diffusion models collapse when trained on high-dimensional, low-sample
-          transcriptomic data. This work partitions the feature space into blocks, trains an
-          independent DDPM per block, and reconstructs coherent synthetic samples via a
-          sample-induced generation strategy — improving geometric fidelity over vanilla DDPM
-          and scDiffusion, and measurably boosting downstream classification accuracy on
-          real cancer and gene-expression datasets.</p>
-        <div class="tag-row">
-          <span class="tag">Diffusion Models</span><span class="tag">Synthetic Data</span>
-          <span class="tag">Transcriptomics</span>
-        </div>
-        <p class="card-byline">Wright State University</p>
-      </article>
-    </div>
+<section class="section reveal" id="research"><div class="section-inner">
+  <p class="eyebrow mono">Research</p><h2 class="section-title">Research Publications</h2>
+  <div class="research-grid">
+    <article class="research-card reveal-item tilt-card"><p class="mono card-kicker">IEEE · ICMLA 2026</p><h3>Centroid Discriminant Projection Analysis via Gradient-Based Optimization</h3><p>A supervised dimensionality reduction method that optimizes within-class compactness and class-centroid separation through gradient-based optimization. Evaluated against eight LDA-family baselines on 11 datasets using cross-validation, repeated train/test splits, classification accuracy, runtime, and convergence analysis.</p><div class="tag-row"><span class="tag">CDPA</span><span class="tag">Dimensionality Reduction</span><span class="tag">Classification</span><span class="tag">PyTorch</span></div><p class="card-byline">Wright State University · Collaborative research</p><a href="https://www.icmla-conference.org/icmla26/schedule.html" class="card-link" target="_blank" rel="noopener">View Conference Program →</a></article>
+    <article class="research-card reveal-item tilt-card"><p class="mono card-kicker">IEEE · ICMLA 2026</p><h3>Sample-Induced Block-wise DDPM for Synthetic Data Generation in HDLSS Regime</h3><p>A diffusion-based framework that partitions high-dimensional feature spaces into blocks and reconstructs synthetic observations. Evaluated across six biological datasets with up to 22,283 features; synthetic augmentation improved downstream classification accuracy by 5.39 percentage points on GLI-85 and 0.93 points on ALLAML.</p><div class="tag-row"><span class="tag">DDPM</span><span class="tag">Synthetic Data</span><span class="tag">Model Evaluation</span><span class="tag">HDLSS</span></div><p class="card-byline">Wright State University · Collaborative research</p><a href="https://icmla-conference.org/icmla26/maintrackshortpapers.html" class="card-link" target="_blank" rel="noopener">View Conference Listing →</a></article>
+    <article class="research-card reveal-item tilt-card"><p class="mono card-kicker">Published · Artificial Intelligence Review · Springer Nature</p><h3>Generative AI for High-Dimensional Biological Data Under HDLSS Constraints: A Critical Review and Comparative Study</h3><p>A review and empirical comparison of generative models under high-dimensional, low-sample-size constraints. Investigated VAE and diffusion-based models using KL divergence, pairwise-distance distributions, PCA diagnostics, and synthetic-data fidelity evaluation.</p><div class="tag-row"><span class="tag">VAE</span><span class="tag">GAN</span><span class="tag">Diffusion Models</span><span class="tag">Model Benchmarking</span></div><p class="card-byline">Wright State University · Collaborative research</p><a href="https://doi.org/10.1007/s10462-026-11758-5" class="card-link" target="_blank" rel="noopener">Read Journal Article →</a></article>
+    <article class="research-card reveal-item tilt-card"><p class="mono card-kicker">Additional Research · Preprint</p><h3>ConvexLDA: A Convex Formulation of Linear Discriminant Analysis</h3><p>A differentiable formulation of LDA using a log-determinant surrogate for supervised dimensionality reduction.</p><div class="tag-row"><span class="tag">Convex Optimization</span><span class="tag">Dimensionality Reduction</span></div><a href="https://arxiv.org/abs/2503.13623" class="card-link" target="_blank" rel="noopener">View Preprint on arXiv →</a></article>
   </div>
-</section>
-
+</div></section>
 <!-- ===== PROJECTS ===== -->
-<section class="section alt reveal" id="projects">
-  <div class="section-inner">
-    <p class="eyebrow mono">Projects</p>
-    <h2 class="section-title">Selected work</h2>
-
-    <div class="project-grid">
-
-      <article class="project-card featured reveal-item tilt-card">
-        <p class="mono card-kicker">RAG · LLM Application</p>
-        <h3>Medical RAG Chatbot</h3>
-        <p>A full-stack Retrieval-Augmented Generation chatbot that answers medical questions
-          grounded in custom PDF documents. Text is chunked, embedded with SentenceTransformer
-          (all-MiniLM-L6-v2), and stored in Pinecone; GPT-4o generates grounded answers via
-          LangChain, served through a Flask app deployed on AWS with a CI/CD pipeline.</p>
-        <div class="tag-row">
-          <span class="tag">LangChain</span><span class="tag">GPT-4o</span>
-          <span class="tag">Pinecone</span><span class="tag">Flask</span>
-          <span class="tag">AWS / CI-CD</span>
-        </div>
-        <a href="https://github.com/vijaykumar90/Medical-Chatbot" class="card-link" target="_blank" rel="noopener">View on GitHub →</a>
-      </article>
-
-      <article class="project-card reveal-item tilt-card">
-        <p class="mono card-kicker">NLP · Model Comparison</p>
-        <h3>Airline Tweet Sentiment Analysis</h3>
-        <p>Full NLP pipeline on the Twitter US Airline Sentiment dataset — EDA, text
-          visualization, Bag-of-Words &amp; TF-IDF features, and four models (Logistic
-          Regression, Naive Bayes, DNN, LSTM) compared on accuracy, per-class F1, and an
-          error analysis of 654 misclassified tweets.</p>
-        <div class="tag-row">
-          <span class="tag">PyTorch</span><span class="tag">scikit-learn</span>
-          <span class="tag">LSTM</span><span class="tag">TF-IDF</span>
-        </div>
-        <a href="https://github.com/vijaykumar90/CS7730-DataScience/tree/main/FinalProject" class="card-link" target="_blank" rel="noopener">View on GitHub →</a>
-      </article>
-
-      <article class="project-card reveal-item tilt-card">
-        <p class="mono card-kicker">Classification · Imbalanced Data</p>
-        <h3>Diabetes Health Indicators Classification</h3>
-        <p>Built and diagnosed six model families (Logistic Regression, SVM with three kernels,
-          two neural architectures) on the CDC BRFSS 2015 dataset (253K records). Identified
-          class imbalance as the root cause of poor minority-class recall across every linear
-          model, and evaluated stratified k-fold cross-validation as a mitigation.</p>
-        <div class="tag-row">
-          <span class="tag">PyTorch</span><span class="tag">SVM</span>
-          <span class="tag">Cross-Validation</span><span class="tag">Class Imbalance</span>
-        </div>
-        <a href="https://github.com/vijaykumar90/CS7730-DataScience/tree/main/Assignment" class="card-link" target="_blank" rel="noopener">View on GitHub →</a>
-      </article>
-
-      <article class="project-card reveal-item tilt-card">
-        <p class="mono card-kicker">Information Retrieval</p>
-        <h3>TF-IDF Document Retrieval</h3>
-        <p>Custom TF-IDF vectorizer and cosine/Euclidean similarity ranking on the Cranfield
-          dataset, evaluated with precision, recall, and F1 on the top-10 retrieved documents
-          per query.</p>
-        <div class="tag-row">
-          <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">TF-IDF</span>
-        </div>
-        <a href="https://github.com/vijaykumar90/IR-Project1" class="card-link" target="_blank" rel="noopener">View on GitHub →</a>
-      </article>
-
-      <article class="project-card reveal-item tilt-card">
-        <p class="mono card-kicker">Information Retrieval</p>
-        <h3>Newsgroup Text Classification</h3>
-        <p>Bernoulli Naive Bayes text classifier on the 20 Newsgroups dataset, implemented both
-          from scratch and with scikit-learn — compared via confusion matrices and evaluation
-          metrics.</p>
-        <div class="tag-row">
-          <span class="tag">Python</span><span class="tag">Naive Bayes</span><span class="tag">scikit-learn</span>
-        </div>
-        <a href="https://github.com/vijaykumar90/IR-Project2" class="card-link" target="_blank" rel="noopener">View on GitHub →</a>
-      </article>
-
-    </div>
-  </div>
-</section>
-
+<section class="section alt reveal" id="projects"><div class="section-inner"><p class="eyebrow mono">Projects</p><h2 class="section-title">Selected Engineering &amp; ML Projects</h2><div class="project-grid">
+  <article class="project-card featured reveal-item tilt-card"><p class="mono card-kicker">RAG · ML Deployment · Cloud Infrastructure</p><h3>Medical Question-Answering Application</h3><p>Built a healthcare-document RAG pipeline with PDF ingestion, approximately 5,000 text chunks, Hugging Face SentenceTransformer embeddings, Pinecone retrieval, and GPT-4o answer generation via LangChain and Flask.</p><p>Containerized and deployed the application on AWS EC2 using Docker, ECR, IAM, and GitHub Actions CI/CD for repeatable image builds and deployment updates.</p><div class="tag-row"><span class="tag">Python</span><span class="tag">LangChain</span><span class="tag">GPT-4o</span><span class="tag">Pinecone</span><span class="tag">Flask</span><span class="tag">Docker</span><span class="tag">AWS</span><span class="tag">CI/CD</span></div><a href="https://github.com/vijaykumar90/Medical-Chatbot" class="card-link" target="_blank" rel="noopener">View on GitHub →</a></article>
+  <article class="project-card reveal-item tilt-card"><p class="mono card-kicker">Classical ML · Academic Project</p><h3>Clustering and High-Dimensional Classification</h3><p>Implemented custom K-Means and investigated spectral clustering with RBF kernels and graph Laplacian eigendecomposition on PBMC, TOX-171, and Lymphoma datasets. Compared initialization strategies, outlier sensitivity, inertia, cluster purity, and PCA visualizations.</p><p>Benchmarked PCA, LDA, and SLCE under clean and noisy data conditions, followed by 5-NN classification and five-fold cross-validation on biological datasets.</p><div class="tag-row"><span class="tag">Python</span><span class="tag">K-Means</span><span class="tag">Spectral Clustering</span><span class="tag">PCA</span><span class="tag">LDA</span><span class="tag">KNN</span></div><p class="card-byline">Algorithms for Biological Data · Wright State University</p></article>
+  <article class="project-card reveal-item tilt-card"><p class="mono card-kicker">NLP · Classification · Model Evaluation</p><h3>Customer Experience Intelligence</h3><p>Built a sentiment classification pipeline on 14,640 airline tweets, using class-imbalance analysis and TF-IDF features. Compared logistic regression, naive Bayes, DNN, and LSTM models, achieving up to 78% test accuracy.</p><p>Evaluated precision, recall, F1-score, and confusion matrices, and analyzed 654 misclassified samples for class confusion, sarcasm, and label imbalance.</p><div class="tag-row"><span class="tag">PyTorch</span><span class="tag">scikit-learn</span><span class="tag">LSTM</span><span class="tag">TF-IDF</span><span class="tag">Error Analysis</span></div><a href="https://github.com/vijaykumar90/CS7730-DataScience/tree/main/FinalProject" class="card-link" target="_blank" rel="noopener">View on GitHub →</a></article>
+  <article class="project-card reveal-item tilt-card"><p class="mono card-kicker">Classification · Imbalanced Data</p><h3>Diabetes Health Indicators Classification</h3><p>Compared logistic regression, SVM with three kernels, and two neural architectures on approximately 253,000 CDC BRFSS 2015 records. Investigated class imbalance and minority-class recall with stratified cross-validation.</p><div class="tag-row"><span class="tag">PyTorch</span><span class="tag">SVM</span><span class="tag">Cross-Validation</span></div><a href="https://github.com/vijaykumar90/CS7730-DataScience/tree/main/Assignment" class="card-link" target="_blank" rel="noopener">View on GitHub →</a></article>
+  <article class="project-card reveal-item tilt-card"><p class="mono card-kicker">Information Retrieval</p><h3>TF-IDF Document Retrieval</h3><p>Implemented a custom TF-IDF vectorizer and cosine/Euclidean similarity ranking on the Cranfield dataset; evaluated precision, recall, and F1 across top-10 retrieved documents.</p><div class="tag-row"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">TF-IDF</span></div><a href="https://github.com/vijaykumar90/IR-Project1" class="card-link" target="_blank" rel="noopener">View on GitHub →</a></article>
+  <article class="project-card reveal-item tilt-card"><p class="mono card-kicker">NLP · Probabilistic Classification</p><h3>Newsgroup Text Classification</h3><p>Implemented Bernoulli Naive Bayes from scratch and compared it with scikit-learn on the 20 Newsgroups dataset using confusion matrices and evaluation metrics.</p><div class="tag-row"><span class="tag">Python</span><span class="tag">Naive Bayes</span><span class="tag">scikit-learn</span></div><a href="https://github.com/vijaykumar90/IR-Project2" class="card-link" target="_blank" rel="noopener">View on GitHub →</a></article>
+</div></div></section>
 <!-- ===== SKILLS ===== -->
-<section class="section reveal" id="skills">
-  <div class="section-inner">
-    <p class="eyebrow mono">Toolbox</p>
-    <h2 class="section-title">What I work with</h2>
-    <div class="skills-grid">
-      <div class="skill-group reveal-item">
-        <h4 class="mono">Languages &amp; Core</h4>
-        <p>Python · SQL · Apex</p>
-      </div>
-      <div class="skill-group reveal-item">
-        <h4 class="mono">ML / DL</h4>
-        <p>PyTorch · scikit-learn · LSTM / DNN · Diffusion Models · Convex Optimization</p>
-      </div>
-      <div class="skill-group reveal-item">
-        <h4 class="mono">LLM &amp; NLP</h4>
-        <p>LangChain · RAG · GPT-4o · Gemma · SentenceTransformers · Pinecone</p>
-      </div>
-      <div class="skill-group reveal-item">
-        <h4 class="mono">Infra &amp; Cloud</h4>
-        <p>AWS · Google Cloud Vertex AI · MLflow · Flask · CI/CD · GitLab</p>
-      </div>
-      <div class="skill-group reveal-item">
-        <h4 class="mono">Data &amp; Analytics</h4>
-        <p>Tableau · Pandas · NumPy · Salesforce CRM · SOQL</p>
-      </div>
-    </div>
-  </div>
-</section>
-
+<section class="section reveal" id="skills"><div class="section-inner"><p class="eyebrow mono">Toolbox</p><h2 class="section-title">What I work with</h2><div class="skills-grid">
+  <div class="skill-group reveal-item"><h4 class="mono">Programming &amp; Databases</h4><p>Python · Java · SQL · Apex · SOQL · JavaScript</p></div>
+  <div class="skill-group reveal-item"><h4 class="mono">Applied Machine Learning</h4><p>PyTorch · scikit-learn · Classification · K-Means · Spectral Clustering · KNN · SVM · PCA · LDA · Feature Engineering</p></div>
+  <div class="skill-group reveal-item"><h4 class="mono">Deep Learning &amp; Generative AI</h4><p>DDPM · VAE · GAN · DNN · LSTM · MaskGCT · Gemma · Gradient-Based Optimization</p></div>
+  <div class="skill-group reveal-item"><h4 class="mono">Data Processing &amp; Evaluation</h4><p>NumPy · Pandas · SciPy · Parquet · Cross-Validation · Precision · Recall · F1 · Cluster Purity · KL Divergence · Class Imbalance · Error Analysis</p></div>
+  <div class="skill-group reveal-item"><h4 class="mono">ML Systems &amp; Infrastructure</h4><p>MLflow · Docker · AWS · Google Cloud Vertex AI · FastAPI · Flask · GPU Training · Mixed Precision · Quantization · Git · CI/CD</p></div>
+  <div class="skill-group reveal-item"><h4 class="mono">LLM &amp; NLP</h4><p>LangChain · RAG · GPT-4o · Hugging Face · SentenceTransformers · Pinecone · TF-IDF · BLEU · chrF</p></div>
+  <div class="skill-group reveal-item"><h4 class="mono">Enterprise Software Engineering</h4><p>Salesforce · Apex Triggers · LWC · Salesforce Flows · Jest · GitLab · Automated Testing · Data Validation · Application Debugging · Release Management</p></div>
+</div></div></section>
+<!-- ===== CERTIFICATIONS ===== -->
+<section class="section reveal" id="certifications"><div class="section-inner"><p class="eyebrow mono">Certifications</p><h2 class="section-title">Professional Credentials</h2><div class="project-grid">
+  <article class="project-card reveal-item tilt-card"><p class="mono card-kicker">Salesforce · Professional Certification</p><h3>Salesforce Certified Platform Developer I (PD1)</h3><p>Apex programming, application development, data modeling, business logic, automated testing, and deployment.</p><div class="tag-row"><span class="tag">Apex</span><span class="tag">SOQL</span><span class="tag">Platform Development</span></div></article>
+  <article class="project-card reveal-item tilt-card"><p class="mono card-kicker">Salesforce · Professional Certification</p><h3>Salesforce Certified Platform App Builder</h3><p>Declarative application development, data modeling, business process automation, and platform customization.</p><div class="tag-row"><span class="tag">Data Modeling</span><span class="tag">Automation</span><span class="tag">Salesforce Platform</span></div></article>
+</div></div></section>
 <!-- ===== CONTACT ===== -->
-<section class="section alt reveal" id="contact">
-  <div class="section-inner narrow center">
-    <p class="eyebrow mono">Get in touch</p>
-    <h2 class="section-title">Let's talk about data.</h2>
-    <p class="lead">Open to Data Science and Machine Learning Engineering roles.</p>
-    <div class="contact-links">
-      <a href="mailto:surineelasaivijaykumar@gmail.com">surineelasaivijaykumar@gmail.com</a>
-      <a href="https://github.com/vijaykumar90" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/saivijaykumarsurineela/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </div>
-</section>
-
-<footer class="footer">
-  <p>© 2026 Vijay Surineela. Built with HTML, CSS, and a convex objective function.</p>
-</footer>
-
+<section class="section alt reveal" id="contact"><div class="section-inner narrow center"><p class="eyebrow mono">Get in touch</p><h2 class="section-title">Let's build intelligent systems.</h2><p class="lead">Based in Sunnyvale, California. Open to Machine Learning Engineering, Applied AI, Data Science, and Software Engineering opportunities.</p><div class="contact-links"><a href="mailto:surineelasaivijaykumar@gmail.com">Email</a><a href="https://github.com/vijaykumar90" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/saivijaykumarsurineela/" target="_blank" rel="noopener">LinkedIn</a><a href="resume-ml-engineering.pdf" download>Download Résumé</a></div></div></section>
+<footer class="footer"><p>© 2026 Vijay Surineela. Built with HTML, CSS, and a convex objective function.</p></footer>
 <script src="script.js"></script>
 </body>
 </html>
